@@ -1,0 +1,12 @@
+// there no css created
+
+@mixin button-style($bg-color:blue,$color:grey,$text-size:18px){
+    padding: 15px 30px;
+    background-color: $bg-color;
+    color: $color;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: $text-size;
+    outline: none;
+}
